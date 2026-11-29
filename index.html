@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>おはぎ ｜ 校正・ライティング</title>
+<meta name="description" content="おはぎのポートフォリオサイト。文章校正・ライティング・SNS投稿文、訪日外国人向けコンテンツのご依頼を受け付けています。">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Shippori+Mincho:wght@400;500;600&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FBF7F1;
+    --bg-soft:#F4ECE2;
+    --card:#FFFFFF;
+    --ink:#4A3E39;
+    --ink-soft:#6B5D56;
+    --line:#E8DED3;
+    --anko:#7A5752;
+    --pink:#D8A7A1;
+    --pink-soft:#F6E4E0;
+    --sage:#9DAF9C;
+    --sage-soft:#E5EDE3;
+    --kinako:#E2C48F;
+    --radius:20px;
+    --text:"Shippori Mincho",serif;
+    --strong:"Zen Maru Gothic",system-ui,sans-serif;
+    --en:"Cormorant Garamond",serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--text);font-weight:500;font-size:16px;line-height:1.95;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+  img,svg{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:10;background:rgba(251,247,241,.88);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+  header.scrolled{border-color:var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--strong);font-size:20px;font-weight:600}
+  .logo svg{width:34px;height:34px}
+  .nav ul{display:flex;gap:28px;list-style:none;font-size:14px}
+  .nav ul a{text-decoration:none;color:var(--ink-soft);transition:color .2s}
+  .nav ul a:hover{color:var(--anko)}
+  .nav .cta{background:var(--anko);color:#fff;padding:8px 18px;border-radius:999px}
+  .nav .cta:hover{color:#fff;opacity:.9}
+  @media (max-width:760px){.nav ul li:not(:last-child){display:none}}
+
+  /* hero */
+  .hero{padding:72px 0 96px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--pink-soft);right:-160px;top:-120px;z-index:-1}
+  .hero::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--sage-soft);left:-90px;bottom:-60px;z-index:-1}
+  .hero-grid{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:48px}
+  .eyebrow{font-family:var(--en);font-style:italic;font-size:20px;color:var(--pink);letter-spacing:.08em}
+  .hero h1{font-family:var(--strong);font-weight:600;font-size:clamp(28px,4.6vw,44px);line-height:1.6;margin:10px 0 22px;letter-spacing:.06em}
+  .hero h1 i{font-style:normal;display:inline-block}
+  .hero h1 span{background:linear-gradient(transparent 62%,var(--pink-soft) 62%)}
+  .hero p.lead{color:var(--ink-soft);font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 32px}
+  .tags li{list-style:none;font-size:13px;padding:4px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;transition:transform .2s,box-shadow .2s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(122,87,82,.18)}
+  .btn-main{background:var(--anko);color:#fff}
+  .btn-sub{background:var(--card);border:1px solid var(--line)}
+  .hero-art{position:relative;justify-self:center;width:min(340px,80vw)}
+  .hero-art .plate{aspect-ratio:1;border-radius:50%;background:var(--card);box-shadow:0 20px 50px rgba(122,87,82,.10);display:grid;place-items:center}
+  .hero-art .plate svg{width:72%}
+  .hero-art .motto{position:absolute;bottom:4%;left:-8%;background:var(--card);border-radius:16px;padding:10px 18px;font-size:13px;box-shadow:0 10px 24px rgba(122,87,82,.10)}
+  .hero-art .motto b{font-family:var(--strong);color:var(--anko);font-size:16px;display:block}
+  @media (max-width:760px){.hero{padding:40px 0 72px}.hero-grid{grid-template-columns:1fr;gap:40px}.hero-art{order:-1;width:min(240px,64vw)}.hero-art .motto{left:-14%}}
+
+  /* section common */
+  section.block{padding:96px 0;scroll-margin-top:40px}
+  .alt{background:var(--bg-soft)}
+  .sec-head{text-align:center;margin-bottom:52px}
+  .sec-head .en{font-family:var(--en);font-style:italic;font-size:18px;color:var(--pink);letter-spacing:.12em}
+  .sec-head h2{font-family:var(--strong);font-weight:600;font-size:clamp(24px,3.4vw,30px);letter-spacing:.1em}
+  .sec-head h2::after{content:"";display:block;width:28px;height:2px;background:var(--sage);margin:14px auto 0;border-radius:2px}
+  @media (max-width:760px){section.block{padding:72px 0}}
+
+  /* about */
+  .about{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:start;background:var(--card);border-radius:var(--radius);padding:44px;border:1px solid var(--line)}
+  .about .icon{width:200px;aspect-ratio:1;border-radius:50%;background:var(--pink-soft);display:grid;place-items:center;margin:0 auto}
+  .about .icon svg{width:70%}
+  .about .name{text-align:center;margin-top:16px;font-family:var(--strong);font-size:22px;font-weight:600}
+  .about .meta{text-align:center;font-size:13px;color:var(--ink-soft)}
+  .about p+p{margin-top:14px}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+  .fact{background:var(--bg);border-radius:14px;padding:14px;text-align:center}
+  .fact b{display:block;font-family:var(--strong);font-size:22px;color:var(--anko);line-height:1.4}
+  .fact span{font-size:12px;color:var(--ink-soft)}
+  .license{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
+  .license span{padding:4px 12px;border-radius:8px;background:var(--sage-soft)}
+  @media (max-width:760px){.about{grid-template-columns:1fr;padding:32px 22px;gap:24px}.about .icon{width:150px}.facts{grid-template-columns:1fr 1fr 1fr;gap:8px}.fact b{font-size:18px}}
+
+  /* works */
+  .works{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .work{background:var(--card);border-radius:var(--radius);padding:30px 26px;border:1px solid var(--line);position:relative}
+  .work .num{font-family:var(--en);font-size:15px;color:var(--pink);font-style:italic}
+  .work h3{font-family:var(--strong);font-size:19px;font-weight:600;margin:4px 0 10px}
+  .work p{font-size:14px;color:var(--ink-soft);line-height:1.85}
+  .work ul{margin-top:14px;font-size:13px;list-style:none}
+  .work li{padding-left:16px;position:relative}
+  .work li::before{content:"";position:absolute;left:2px;top:.8em;width:6px;height:6px;border-radius:50%;background:var(--sage)}
+  .feature{margin-top:20px;border-radius:var(--radius);background:linear-gradient(120deg,var(--pink-soft),var(--sage-soft));padding:32px 34px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+  .feature .badge{font-size:12px;background:var(--card);padding:4px 12px;border-radius:999px;color:var(--anko);font-weight:700;white-space:nowrap}
+  .feature h3{font-family:var(--strong);font-size:19px;font-weight:600}
+  .feature p{font-size:14px;color:var(--ink-soft)}
+  .also{margin-top:20px;background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:28px 30px}
+  .also h4{font-size:15px;margin-bottom:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips span{font-size:13px;padding:5px 14px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+  .flow{margin-top:20px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .flow div{background:var(--card);border-radius:16px;padding:18px;border:1px solid var(--line);font-size:13px}
+  .flow b{display:block;font-size:14px;color:var(--anko);margin-bottom:2px}
+  .price{text-align:center;margin-top:28px;font-size:15px}
+  .price .btn{margin-top:18px}
+  .price span{background:linear-gradient(transparent 60%,var(--kinako) 60%);padding:0 4px}
+  @media (max-width:860px){.works{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.feature{grid-template-columns:1fr;gap:10px;padding:26px 22px}.feature .badge{justify-self:start}}
+
+  /* career */
+  .timeline{max-width:680px;margin:0 auto;list-style:none;position:relative}
+  .timeline::before{content:"";position:absolute;left:15px;top:8px;bottom:8px;width:2px;background:repeating-linear-gradient(var(--line) 0 6px,transparent 6px 12px)}
+  .timeline li{position:relative;padding:0 0 34px 56px}
+  .timeline li:last-child{padding-bottom:0}
+  .timeline .dot{position:absolute;left:9px;top:10px;width:14px;height:14px;border-radius:50%;background:var(--card);border:2px solid var(--pink)}
+  .timeline li.now .dot{background:var(--anko);border-color:var(--anko)}
+  .timeline .step{font-family:var(--en);font-style:italic;color:var(--pink);font-size:15px}
+  .timeline h3{font-family:var(--strong);font-weight:600;font-size:18px;line-height:1.6}
+  .timeline p{font-size:14px;color:var(--ink-soft)}
+
+  /* favorites */
+  .favs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .fav{background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+  .fav .top{position:relative;aspect-ratio:4/3;display:grid;place-items:center}
+  .fav .top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .fav .ph{font-family:var(--strong);font-size:13px;color:var(--ink-soft);opacity:.8}
+  .fav:nth-child(1) .top{background:var(--pink-soft)}
+  .fav:nth-child(2) .top{background:var(--sage-soft)}
+  .fav:nth-child(3) .top{background:#F3E7D1}
+  .fav .body{padding:22px 24px 26px}
+  .fav h3{font-family:var(--strong);font-weight:600;font-size:18px;margin-bottom:6px}
+  .fav p{font-size:14px;color:var(--ink-soft)}
+  .stamps{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .stamps span{font-size:12px;padding:2px 10px;border-radius:999px;background:var(--bg)}
+  @media (max-width:860px){.favs{grid-template-columns:1fr}}
+
+  /* contact */
+  .contact{max-width:640px;margin:0 auto;text-align:center;background:var(--card);border-radius:28px;padding:52px 36px;border:1px solid var(--line)}
+  .contact p{color:var(--ink-soft);font-size:15px}
+  .contact .btn{margin-top:28px;padding:16px 40px;font-size:16px}
+  .contact small{display:block;margin-top:16px;font-size:12px;color:var(--ink-soft)}
+  .draft-note{display:inline-block;margin-top:18px;font-size:12px;background:var(--pink-soft);color:var(--anko);padding:4px 12px;border-radius:8px}
+
+  footer{padding:40px 0;text-align:center;font-size:12px;color:var(--ink-soft)}
+  footer .logo{justify-content:center;margin-bottom:8px;font-size:16px}
+  footer .logo svg{width:26px;height:26px}
+
+  .js .reveal{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  .logo,.nav .cta{white-space:nowrap}
+  /* 強調・UIはゴシック、長文は明朝 */
+  .nav ul,.btn,.tags,.chips,.stamps,.flow b,.license,.price,.contact small,.draft-note,.work li,.fact span{font-family:var(--strong)}
+  h1,h2,h3,h4,.logo,.name,.fact b{font-weight:700}
+  @media (max-width:420px){.wrap{padding:0 16px}.hero h1{font-size:24px}.hero-art .motto{left:0}.facts .fact{padding:10px 4px}}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="ohagi" viewBox="0 0 120 100">
+      <ellipse cx="60" cy="90" rx="44" ry="6" fill="#E8DED3"/>
+      <path d="M14 58c0-26 20-44 46-44s46 18 46 44c0 18-18 28-46 28S14 76 14 58z" fill="#7A5752"/>
+      <path d="M30 34c6-8 16-12 26-12" stroke="#94706A" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <circle cx="40" cy="44" r="2.6" fill="#94706A"/><circle cx="78" cy="36" r="2.2" fill="#94706A"/><circle cx="28" cy="64" r="2.2" fill="#94706A"/>
+      <circle cx="47" cy="56" r="3.4" fill="#3E2C29"/><circle cx="73" cy="56" r="3.4" fill="#3E2C29"/>
+      <path d="M55 63q5 5 10 0" stroke="#3E2C29" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+      <ellipse cx="38" cy="64" rx="6" ry="3.6" fill="#E59C93" opacity=".85"/><ellipse cx="82" cy="64" rx="6" ry="3.6" fill="#E59C93" opacity=".85"/>
+      <g transform="rotate(35 96 54)">
+        <rect x="91" y="30" width="10" height="40" rx="2" fill="#E2C48F"/>
+        <rect x="91" y="30" width="10" height="7" rx="2" fill="#D8A7A1"/>
+        <path d="M91 70h10l-5 10z" fill="#F3E7D1"/><path d="M94.5 77h3l-1.5 3z" fill="#4A3E39"/>
+      </g>
+      <ellipse cx="90" cy="66" rx="7" ry="5" fill="#7A5752"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><svg><use href="#ohagi"/></svg>おはぎ</a>
+    <ul>
+      <li><a href="#about">プロフィール</a></li>
+      <li><a href="#works">お仕事</a></li>
+      <li><a href="#career">経歴</a></li>
+      <li><a href="#favorites">好きなもの</a></li>
+      <li><a class="cta" href="#contact">お問い合わせ</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Proofreading &amp; Writing</div>
+        <h1><i>誤字脱字から</i><i>言い回しまで。</i><br><i><span>読み手に届く文章</span>に</i><i>整えます。</i></h1>
+        <p class="lead">校正・ライティングを中心に、海外ディズニーや旅の経験を活かした発信をしています。読む人にも、ご依頼くださる方にもわかりやすい仕事を心がけています。</p>
+        <ul class="tags">
+          <li>文章校正・校閲</li><li>Web記事ライティング</li><li>SNS投稿文</li><li>英日翻訳</li>
+        </ul>
+        <div class="btns">
+          <a class="btn btn-main" href="#contact">ご相談はこちら →</a>
+          <a class="btn btn-sub" href="#works">できること</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="plate"><svg><use href="#ohagi"/></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="en">About</div><h2>プロフィール</h2></div>
+      <div class="about reveal">
+        <div>
+          <div class="icon"><svg><use href="#ohagi"/></svg></div>
+          <div class="name">おはぎ</div>
+          <div class="meta">20代・千葉県出身／東京都在住</div>
+        </div>
+        <div>
+          <p>はじめまして、おはぎです。大学で演劇学を専攻し、エンタメの世界で宣伝や制作に関わってきました。</p>
+          <p>その後、オーストラリアでのワーキングホリデーを経て、フロリダディズニーでキャストとして勤務。海外のお客さまに日本の食と文化を紹介してきました。訪れた国は10カ国以上です。</p>
+          <p>いまはエンタメ企業でマーケティングに携わりながら、ライティング・校正の活動をしています。公開前の文章を読み手の目線で見直し、「ちゃんと伝わる文章」に整えるのが得意です。</p>
+          <div class="facts">
+            <div class="fact"><b>10<small>カ国+</small></b><span>訪れた国</span></div>
+            <div class="fact"><b>4<small>パーク</small></b><span>フロリダ全パーク制覇</span></div>
+            <div class="fact"><b>24<small>h</small></b><span>以内にお返事</span></div>
+          </div>
+          <div class="license"><span>🎓 観光英語検定 2級</span><span>🌏 世界遺産検定 2級</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="works">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="en">Works</div><h2>受けられるお仕事</h2></div>
+      <div class="works">
+        <article class="work reveal">
+          <div class="num">01</div>
+          <h3>文章校正・校閲</h3>
+          <p>誤字脱字から、不自然な言い回しまで。読み手がつまずかない文章に整えます。</p>
+          <ul><li>誤字脱字・表記ゆれ・文法</li><li>表記ルールの統一</li><li>事実確認が必要な箇所の指摘</li></ul>
+        </article>
+        <article class="work reveal">
+          <div class="num">02</div>
+          <h3>ライティング・リライト</h3>
+          <p>エンタメや旅行など、実体験を活かせるジャンルが得意です。</p>
+          <ul><li>Web記事・メルマガ</li><li>イベント紹介文・ファン向け告知</li><li>旅行・ディズニー・世界遺産</li></ul>
+        </article>
+        <article class="work reveal">
+          <div class="num">03</div>
+          <h3>SNS投稿文</h3>
+          <p>マーケティング実務の経験をもとに、届く言葉を考えます。</p>
+          <ul><li>X・Instagramの投稿文</li><li>キャプション・告知文</li><li>キャンペーン文面</li></ul>
+        </article>
+        <article class="work reveal">
+          <div class="num">04</div>
+          <h3>訪日外国人向けコンテンツ</h3>
+          <p>海外で日本文化を伝えてきた経験を活かします。</p>
+          <ul><li>英語のかんたんな記事・案内文</li><li>旅行プラン・観光ルートの企画</li><li>英語圏の方向けの日本語資料</li></ul>
+        </article>
+      </div>
+
+      <div class="also reveal">
+        <h4>あわせてご依頼いただけること</h4>
+        <div class="chips">
+          <span>英日翻訳</span><span>英語での情報リサーチ</span><span>動画・音声のかんたん編集</span><span>バナー・サムネイル制作（Canva / Figma）</span><span>ホームページ・LP制作（WordPress / ノーコード）</span><span>記事の入稿・サイト更新</span><span>資料作成（Excel / PowerPoint）</span><span>データ入力</span>
+        </div>
+      </div>
+
+      <div class="flow reveal">
+        <div><b>📩 24時間以内に返信</b>まずはお気軽にご連絡ください</div>
+        <div><b>🕘 平日夜・土日中心</b>オンライン打ち合わせもOK</div>
+        <div><b>✏️ 修正箇所がわかる納品</b>修正履歴・赤字でお戻しします</div>
+        <div><b>🤝 AIは補助のみ</b>最終確認は必ず自分の目で</div>
+      </div>
+
+      <div class="price reveal">
+        <p><span>お見積もりはお気軽にご相談ください</span></p>
+        <a class="btn btn-main form-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeM5z3jeGXBGSdW97bKSsNF3HdU_-T-H3z_SSotk5o_gww1bA/viewform" target="_blank" rel="noopener">お問い合わせフォームへ</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="career">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="en">Career</div><h2>経歴</h2></div>
+      <ol class="timeline">
+        <li class="reveal"><div class="dot"></div><div class="step">Step 1</div><h3>大学で演劇学を専攻</h3><p>舞台や物語が人に届くしくみを学びました。</p></li>
+        <li class="reveal"><div class="dot"></div><div class="step">Step 2</div><h3>新卒でエンタメ制作会社へ</h3><p>プロジェクト管理や宣伝業務を担当しました。</p></li>
+        <li class="reveal"><div class="dot"></div><div class="step">Step 3</div><h3>フィリピンで語学留学</h3><p>バギオで英語を集中して学び、海外へ挑戦する準備をしました。</p></li>
+        <li class="reveal"><div class="dot"></div><div class="step">Step 4</div><h3>オーストラリアでワーキングホリデー</h3><p>メルボルン、ホバート、ケアンズ、木曜島、シドニーなど各地で暮らし、働きました。</p></li>
+        <li class="reveal"><div class="dot"></div><div class="step">Step 5</div><h3>フロリダディズニーでキャストとして勤務</h3><p>エプコットの日本館で、世界中のお客さまに日本の食と文化を紹介しました。</p></li>
+        <li class="reveal now"><div class="dot"></div><div class="step">Now</div><h3>エンタメ企業でマーケティング × ライティング</h3><p>帰国後、ファンクラブサイトの運営やSNS運用に携わりながら、ライティング活動を始めました。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block alt" id="favorites">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="en">Favorites</div><h2>好きなもの</h2></div>
+      <div class="favs">
+        <div class="fav reveal">
+          <div class="top"><span class="ph">📷 写真をここに入れます</span><img src="images/fav-disney.jpg" alt="世界のディズニーの写真" loading="lazy" onerror="this.remove()"></div>
+          <div class="body">
+            <h3>世界のディズニー</h3>
+            <p>フロリダの4パークすべてを訪れ、ホテルのキャラクターダイニングは全店制覇。ディズニークルーズにも乗りました。</p>
+            <div class="stamps"><span>東京</span><span>カリフォルニア</span><span>香港</span><span>フロリダ</span><span>クルーズ</span></div>
+          </div>
+        </div>
+        <div class="fav reveal">
+          <div class="top"><span class="ph">📷 写真をここに入れます</span><img src="images/fav-travel.jpg" alt="旅先の写真" loading="lazy" onerror="this.remove()"></div>
+          <div class="body">
+            <h3>旅すること</h3>
+            <p>アメリカ各地をはじめ、ヨーロッパや中南米まで。旅先の歴史や文化を知るのが好きです。</p>
+            <div class="stamps"><span>ニューヨーク</span><span>ロンドン</span><span>マチュピチュ</span><span>中欧周遊</span><span>カンクン</span></div>
+          </div>
+        </div>
+        <div class="fav reveal">
+          <div class="top"><span class="ph">📷 写真をここに入れます</span><img src="images/fav-sky.jpg" alt="旅の途中、飛行機の窓から見た景色" loading="lazy" onerror="this.remove()"></div>
+          <div class="body">
+            <h3>ミュージカル・美術館</h3>
+            <p>旅先では劇場と美術館に必ず足を運びます。演劇を学んでいた頃から、舞台はずっと特別な存在です。</p>
+            <div class="stamps"><span>ブロードウェイ</span><span>ウエストエンド</span><span>MoMA</span><span>MET</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="en">Contact</div><h2>お問い合わせ</h2></div>
+      <div class="contact reveal">
+        <p>お仕事のご依頼・ご相談は、下のフォームからお気軽にどうぞ。<br>内容が決まっていない段階でも大歓迎です。</p>
+        <a class="btn btn-main form-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeM5z3jeGXBGSdW97bKSsNF3HdU_-T-H3z_SSotk5o_gww1bA/viewform" target="_blank" rel="noopener">お問い合わせフォームへ</a>
+        <small>24時間以内にお返事します（Googleフォームが開きます）</small>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="logo"><svg><use href="#ohagi"/></svg>おはぎ</div>
+  © おはぎ
+</footer>
+
+<script>
+  const h=document.querySelector('header');
+  addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>10),{passive:true});
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.documentElement.classList.add('js');
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+    setTimeout(()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')),2500);
+  }
+</script>
+</body>
+</html>
