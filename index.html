@@ -157,6 +157,11 @@
   .contact small{display:block;margin-top:16px;font-size:12px;color:var(--ink-soft)}
   .draft-note{display:inline-block;margin-top:18px;font-size:12px;background:var(--pink-soft);color:var(--anko);padding:4px 12px;border-radius:8px}
 
+  .note-link{display:flex;align-items:center;gap:12px;margin-top:22px;padding:14px 18px;border-radius:14px;background:var(--bg);border:1px solid var(--line);text-decoration:none;font-family:var(--strong);font-size:14px;transition:transform .2s,box-shadow .2s}
+  .note-link:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(122,87,82,.12)}
+  .note-badge{background:var(--ink);color:#fff;font-family:var(--en);font-weight:500;font-size:15px;padding:0 10px;border-radius:6px;line-height:1.6}
+  .note-link .arrow{margin-left:auto;color:var(--pink)}
+  .foot-note{display:inline-block;margin-bottom:6px;font-family:var(--strong);color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}
   footer{padding:40px 0;text-align:center;font-size:12px;color:var(--ink-soft)}
   footer .logo{justify-content:center;margin-bottom:8px;font-size:16px}
   footer .logo svg{width:26px;height:26px}
@@ -241,6 +246,7 @@
           <p>その後、オーストラリアでのワーキングホリデーを経て、フロリダディズニーでキャストとして勤務。海外のお客さまに日本の食と文化を紹介してきました。訪れた国は10カ国以上です。</p>
           <p>いまはエンタメ企業でマーケティングに携わりながら、ライティング・校正の活動をしています。公開前の文章を読み手の目線で見直し、「ちゃんと伝わる文章」に整えるのが得意です。</p>
           <div class="license"><span>🎓 観光英語検定 2級</span><span>🌏 世界遺産検定 2級</span></div>
+          <a class="note-link" href="https://note.com/taiyakino_note" target="_blank" rel="noopener"><span class="note-badge">note</span>旅や海外ディズニーの記事を書いています<span class="arrow">→</span></a>
         </div>
       </div>
     </div>
@@ -349,7 +355,8 @@
 
 <footer>
   <div class="logo"><svg><use href="#ohagi"/></svg>おはぎ</div>
-  © おはぎ
+  <a class="foot-note" href="https://note.com/taiyakino_note" target="_blank" rel="noopener">note</a>
+  <div>© おはぎ</div>
 </footer>
 
 <script>
